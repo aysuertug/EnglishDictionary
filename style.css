@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #c50404;
+    width: 500px;
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.word {
+    width: 450px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    padding: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+.button {
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: darkgreen;
+    color: white;
+}
+
+.translateDiv {
+    display: none;
+}
